@@ -23,7 +23,7 @@ Dear `[Trainer Name]`,
 I hope you are doing well. I am writing to submit my AI-07 Personal Expense Budget Advisor mini-project and portfolio for the T.I.M.E. Generative AI module (`Batch: [Add Batch]`).
 
 - **GitHub Portfolio & Mini-Project Repository:** https://github.com/lokeshwaran-rp/my-ai-portfolio  
-- **Live Demo (Streamlit App):** https://lokeshwaran-rp-expense-budget-advisor-ai-app-yvw3r7.streamlit.app/  
+- **Live Demo (Streamlit App):** https://my-ai-portfolio-7zc2yxjdhwdwaet4tzkyhw.streamlit.app/  
 
 The repository contains the full source code (`app.py`, `generate_data.py`), documented system/user prompts, synthetic Indian transaction dataset (`data/monthly_expenses.csv`), test log with prompt improvement evidence, and setup instructions.
 

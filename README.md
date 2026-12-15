@@ -4,7 +4,7 @@
 **Course / Batch:** T.I.M.E. Placement Training Programme — Generative AI Module (`<Add Batch ID>`)  
 **GitHub Username:** `lokeshwaran-rp`  
 **Portfolio Repository:** https://github.com/lokeshwaran-rp/my-ai-portfolio  
-**Live Mini-Project App:** https://lokeshwaran-rp-expense-budget-advisor-ai-app-yvw3r7.streamlit.app/  
+**Live Mini-Project App:** https://my-ai-portfolio-7zc2yxjdhwdwaet4tzkyhw.streamlit.app/  
 
 ---
 

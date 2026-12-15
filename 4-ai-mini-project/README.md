@@ -244,5 +244,5 @@ Full test inputs, expected/actual outputs, and failure observations are document
 
 ## 18. Live Application Link
 
-- **Live App URL:** https://lokeshwaran-rp-expense-budget-advisor-ai-app-yvw3r7.streamlit.app/
+- **Live App URL:** https://my-ai-portfolio-7zc2yxjdhwdwaet4tzkyhw.streamlit.app/
 - **GitHub Repository:** https://github.com/lokeshwaran-rp/my-ai-portfolio (folder: `4-ai-mini-project/`)
