@@ -1,10 +1,10 @@
 # Personal AI Portfolio — Generative AI Module
 
-**Student Name:** Lokeshwaran R P  
+**Name:** LOKESHWARAN R P  
 **Course / Batch:** T.I.M.E. Placement Training Programme — Generative AI Module (`<Add Batch ID>`)  
 **GitHub Username:** `lokeshwaran-rp`  
+**Portfolio Repository:** https://github.com/lokeshwaran-rp/my-ai-portfolio  
 **Live Mini-Project App:** https://lokeshwaran-rp-expense-budget-advisor-ai-app-yvw3r7.streamlit.app/  
-**Standalone Mini-Project Repo:** https://github.com/lokeshwaran-rp/Expense-Budget-Advisor-AI  
 
 ---
 
@@ -18,12 +18,14 @@
 
 ---
 
-## Portfolio Folder Structure & Navigation
+## Repository Structure & Contents
+
+This single repository contains **all** required T.I.M.E. Generative AI Module deliverables:
 
 | Folder / File | Required Deliverable | Link |
 |---|---|---|
 | `1-prompt-templates/` | Five best prompts (original weak prompt, improved prompt, measured result) | [1-prompt-templates/five-best-prompts.md](1-prompt-templates/five-best-prompts.md) |
 | `2-ai-coding/` | AI-written code, one real bug found, the fix, and how it was found | [2-ai-coding/ai-coding-bug-fix.md](2-ai-coding/ai-coding-bug-fix.md) |
 | `3-productivity/` | One AI-made summary, one email, and one slide outline with verification notes | [3-productivity/productivity-samples.md](3-productivity/productivity-samples.md) |
-| `4-ai-mini-project/` | Complete AI-07 Personal Expense Budget Advisor project, tests, and evidence | [4-ai-mini-project/README.md](4-ai-mini-project/README.md) |
+| `4-ai-mini-project/` | Complete AI-07 Personal Expense Budget Advisor app, dataset, prompts, and tests | [4-ai-mini-project/README.md](4-ai-mini-project/README.md) |
 | `5-reflection.md` | Honest reflection: what AI did well, where it failed, lessons learned, and next steps | [5-reflection.md](5-reflection.md) |

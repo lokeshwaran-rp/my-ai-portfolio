@@ -1,6 +1,6 @@
 # Personal Expense Budget Advisor (AI-07)
 
-**Student Name:** Lokeshwaran R P  
+**Student Name:** LOKESHWARAN R P  
 **Course / Batch:** T.I.M.E. Placement Training Programme — Generative AI Module (`<Add Batch ID>`)  
 **GitHub Username:** `lokeshwaran-rp`  
 **Assignment ID:** AI-07  
@@ -233,7 +233,7 @@ Full test inputs, expected/actual outputs, and failure observations are document
 
 1. Push this project to a **public GitHub repository** (verify `.streamlit/secrets.toml` and `.env` are NOT committed).
 2. Visit [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-3. Click **New app**, select your repository, branch (`main`), and main file path (`app.py`).
+3. Click **New app**, select `lokeshwaran-rp/my-ai-portfolio`, branch (`main`), and main file path (`4-ai-mini-project/app.py`).
 4. Open **App Settings → Secrets** and add:
    ```toml
    GROQ_API_KEY = "YOUR_NEW_GROQ_API_KEY"
@@ -245,4 +245,4 @@ Full test inputs, expected/actual outputs, and failure observations are document
 ## 18. Live Application Link
 
 - **Live App URL:** https://lokeshwaran-rp-expense-budget-advisor-ai-app-yvw3r7.streamlit.app/
-- **GitHub Repository:** https://github.com/lokeshwaran-rp/Expense-Budget-Advisor-AI
+- **GitHub Repository:** https://github.com/lokeshwaran-rp/my-ai-portfolio (folder: `4-ai-mini-project/`)
