@@ -26,6 +26,6 @@ This single repository contains **all** required T.I.M.E. Generative AI Module d
 |---|---|---|
 | `1-prompt-templates/` | Five best prompts (original weak prompt, improved prompt, measured result) | [1-prompt-templates/five-best-prompts.md](1-prompt-templates/five-best-prompts.md) |
 | `2-ai-coding/` | AI-written code, one real bug found, the fix, and how it was found | [2-ai-coding/ai-coding-bug-fix.md](2-ai-coding/ai-coding-bug-fix.md) |
-| `3-productivity/` | One AI-made summary, one email, and one slide outline with verification notes | [3-productivity/productivity-samples.md](3-productivity/productivity-samples.md) |
+| `3-productivity/` | One AI-made summary, one email, and one slide outline with verification notes | [summary.md](3-productivity/summary.md) · [email.md](3-productivity/email.md) · [slide-outline.md](3-productivity/slide-outline.md) · [overview](3-productivity/productivity-samples.md) |
 | `4-ai-mini-project/` | Complete AI-07 Personal Expense Budget Advisor app, dataset, prompts, and tests | [4-ai-mini-project/README.md](4-ai-mini-project/README.md) |
 | `5-reflection.md` | Honest reflection: what AI did well, where it failed, lessons learned, and next steps | [5-reflection.md](5-reflection.md) |
